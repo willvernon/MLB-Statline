@@ -1,0 +1,24 @@
+[project]
+name = "mlb-statline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Will Vernon", email = "115375644+willvernon@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "mlbapi>=1.1.1",
+]
+
+[project.scripts]
+mlb-statline = "mlb_statline:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.3.0",
+]
