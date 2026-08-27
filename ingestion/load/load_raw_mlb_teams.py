@@ -9,8 +9,9 @@ from ingestion.ducklake import get_connection
 mlb = Client()
 
 
-def main() -> None:
-    season = date.today().year
+def main(season: int | None) -> None:
+    if season is None:
+        season = date.today().year
     teams = mlb.teams(season=season, league_ids=[103, 104])
 
     rows = []
