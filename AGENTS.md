@@ -226,6 +226,8 @@ Target pattern for Python loaders (`ingestion/load/load_raw_mlb_*.py` — not cr
 
 - Feature branches + PRs for everything, even solo — `main` stays merge-only
 - Conventional Commits (`feat:`, `fix:`, `chore:`, `docs:`, …) with meaningful scopes
+- Never add `Co-authored-by` (Cursor, bots, or anyone). Commits are Vernon only. If a
+  trailer gets injected, strip it before push.
 - Never commit: `.env`, `lake/`, `*.duckdb`, `*.duckdb.wal`, dbt `target/`, `dbt_packages/`,
   `__pycache__/`, `.venv/`
 - Don't write or edit `devlog/` or `todo.md` unless asked
@@ -251,6 +253,7 @@ not start by rebuilding orchestration.
 - Don't write implementation code, dbt models, or DAGs unless explicitly asked (**"write it"**)
 - Don't write or edit `devlog/` entries
 - Don't install anything outside `uv`, don't push to `main`, don't touch `.env`
+- Don't co-author commits. No `Co-authored-by` trailers, ever.
 - Don't silently "fix" inconsistencies — surface them so Vernon can decide
 - Don't teach sabermetrics or add advanced stats to unblock the pipeline
 - Don't use the dead `statline` Jupyter kernel

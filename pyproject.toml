@@ -8,7 +8,18 @@ authors = [
 ]
 requires-python = ">=3.13"
 dependencies = [
+    "dagster>=1.13.18",
+    "dagster-dbt>=0.29.18",
+    "dagster-duckdb>=0.29.18",
+    "dagster-webserver>=1.13.18",
+    "dbt-duckdb>=1.11.0",
+    "duckdb>=1.5.5",
     "mlbapi>=1.1.1",
+    "numpy>=2.5.2",
+    "pandas>=3.0.5",
+    "pyarrow>=25.0.1",
+    "python-dotenv>=1.2.3",
+    "requests>=2.34.2",
 ]
 
 [project.scripts]
